@@ -1,5 +1,9 @@
 # 🛡️ VendorSentinel — AI-Powered Vendor Risk Intelligence
 
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Hackathon](https://img.shields.io/badge/lablab.ai-Bright%20Data%20Hackathon-6366F1)](https://github.com/Abdul-Insighht/VendorSentinel)
+
+
 Every modern enterprise relies on third-party SaaS, cloud, and infrastructure vendors. However, every AI-powered threat model hits the same wall: bot detection, stale data, rate limits, and geo-blocks. 
 
 **VendorSentinel** overcomes these challenges by using **Bright Data’s complete infrastructure stack** (SERP API, Web Unlocker, Web Scraper API, and Scraping Browser) to continuously crawl public web data in real-time, feeding live signals into an **AI Risk Scoring Engine** powered by GPT-4o-mini.
